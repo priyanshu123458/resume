@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resume — Your Name</title>
+  <style>
+    :root{
+      --accent:#0b74de;
+      --muted:#666;
+      --bg:#f7f8fb;
+      --card:#ffffff;
+      --max-width:900px;
+      --radius:12px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:24px;background:var(--bg);display:flex;justify-content:center;color:#222}
+    .container{width:100%;max-width:var(--max-width)}
+
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:0 6px 30px rgba(20,30,40,0.06);overflow:hidden}
+
+    header{padding:28px 28px 18px;display:flex;gap:20px;align-items:center}
+    .avatar{width:96px;height:96px;border-radius:12px;flex:0 0 96px;background:linear-gradient(135deg,var(--accent),#6ec1ff);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:28px}
+    .head-meta{flex:1}
+    h1{margin:0;font-size:24px}
+    p.role{margin:6px 0 0;color:var(--muted)}
+
+    .contact{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px;font-size:14px;color:var(--muted)}
+    .layout{display:grid;grid-template-columns:260px 1fr}
+    @media (max-width:800px){.layout{grid-template-columns:1fr;padding:18px}.left{order:2}.right{order:1}}
+
+    /* Left column */
+    .left{background:linear-gradient(180deg,rgba(11,116,222,0.03),transparent);padding:20px}
+    .section{margin-bottom:18px}
+    .section h3{margin:0 0 10px;font-size:14px;color:var(--accent);letter-spacing:0.6px}
+    .skill{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+    .skill .bar{height:8px;background:#e6eefc;border-radius:8px;flex:1;margin-left:10px;overflow:hidden}
+    .skill .bar > i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,var(--accent),#6ec1ff)}
+    .chip{display:inline-block;padding:6px 8px;border-radius:999px;background:#f0f6ff;margin:4px 4px 0;font-size:13px}
+
+    /* Right column */
+    .right{padding:20px}
+    .job{margin-bottom:18px}
+    .job h4{margin:0;font-size:16px}
+    .muted{color:var(--muted);font-size:14px}
+    .bullets{margin:8px 0 0;padding-left:18px}
+
+    footer{padding:16px 20px;border-top:1px solid #f1f4f8;background:linear-gradient(180deg,transparent,rgba(11,116,222,0.01))}
+
+    /* Print-friendly */
+    @media print{
+      body{background:#fff;margin:0}
+      .container{max-width:100%}
+      .avatar{background:#999;color:#fff}
+      .layout{grid-template-columns:260px 1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <div class="avatar">YK</div>
+        <div class="head-meta">
+          <h1>Your Name</h1>
+          <p class="role">Software Engineer • Full‑Stack Developer • ML Enthusiast</p>
+          <div class="contact">
+            <div>📍 City, Country</div>
+            <div>✉️ <a href="mailto:you@example.com">you@example.com</a></div>
+            <div>🔗 <a href="https://your-website.example" target="_blank">your-website.example</a></div>
+            <div>📱 +91 98765 43210</div>
+          </div>
+        </div>
+      </header>
+
+      <div class="layout">
+        <aside class="left">
+          <div class="section">
+            <h3>Profile</h3>
+            <p class="muted">Product-focused engineer with X years building scalable web applications and machine learning pipelines. Strong foundation in algorithms, systems design and data-driven decision making.</p>
+          </div>
+
+          <div class="section">
+            <h3>Skills</h3>
+            <div class="skill"><strong>JavaScript</strong><div class="bar"><i style="width:90%"></i></div></div>
+            <div class="skill"><strong>Python</strong><div class="bar"><i style="width:88%"></i></div></div>
+            <div class="skill"><strong>React</strong><div class="bar"><i style="width:85%"></i></div></div>
+            <div class="skill"><strong>Machine Learning</strong><div class="bar"><i style="width:78%"></i></div></div>
+          </div>
+
+          <div class="section">
+            <h3>Tools</h3>
+            <div class="chip">Git</div><div class="chip">Docker</div><div class="chip">AWS</div><div class="chip">TensorFlow</div>
+            <div style="clear:both"></div>
+          </div>
+
+          <div class="section">
+            <h3>Education</h3>
+            <div class="muted">B.Tech in Computer Science<br/>ABC University — 2022</div>
+          </div>
+
+          <div class="section">
+            <h3>Languages</h3>
+            <div class="muted">English (Fluent)<br/>Hindi (Native)</div>
+          </div>
+        </aside>
+
+        <main class="right">
+          <section class="section">
+            <h3>Experience</h3>
+
+            <article class="job">
+              <h4>Software Engineer — Example Corp</h4>
+              <div class="muted">Jun 2023 — Present · City, Country</div>
+              <ul class="bullets">
+                <li>Built a microservices-based analytics platform used by 100k+ monthly active users.</li>
+                <li>Reduced API latency by 45% by introducing caching and async processing.</li>
+                <li>Led a small team of 3 to deliver a cross-platform feature from design to production.</li>
+              </ul>
+            </article>
+
+            <article class="job">
+              <h4>ML Intern — DataLabs</h4>
+              <div class="muted">Jan 2022 — May 2023 · Remote</div>
+              <ul class="bullets">
+                <li>Developed image classification pipelines (ResNet, EfficientNet) and improved accuracy by 6% using augmentation strategies.</li>
+                <li>Productionized a model using Docker and CI/CD; decreased deployment time by 70%.</li>
+              </ul>
+            </article>
+          </section>
+
+          <section class="section">
+            <h3>Projects</h3>
+            <div class="job">
+              <h4>SmartResume — Resume parser and ranking</h4>
+              <div class="muted">GitHub · <a href="#">github.com/you/smartresume</a></div>
+              <p class="muted">A full‑stack application that parses resumes and ranks candidates using custom heuristics and ML models.</p>
+            </div>
+
+            <div class="job">
+              <h4>CampusNav — Indoor navigation</h4>
+              <div class="muted">Mobile · <a href="#">playstore link</a></div>
+              <p class="muted">Built a React Native app with offline maps and path optimization for campus navigation.</p>
+            </div>
+          </section>
+
+          <section class="section">
+            <h3>Certifications</h3>
+            <p class="muted">Machine Learning — Coursera | AWS Solutions Architect — Associate</p>
+          </section>
+
+          <section class="section">
+            <h3>Interests</h3>
+            <p class="muted">Open-source, Hackathons, Mentoring students, Chess</p>
+          </section>
+        </main>
+      </div>
+
+      <footer>
+        <div class="muted">References available on request · Updated: Sep 25, 2025</div>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
